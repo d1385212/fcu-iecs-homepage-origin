@@ -1,0 +1,13 @@
+127.0.0.1_5500-20260319T165141.json
+index.html
+skills-lock.json
+.agents/skills/accessibility/SKILL.md
+.agents/skills/accessibility/references/A11Y-PATTERNS.md
+.agents/skills/accessibility/references/WCAG.md
+.agents/skills/best-practices/SKILL.md
+.agents/skills/core-web-vitals/SKILL.md
+.agents/skills/core-web-vitals/references/LCP.md
+.agents/skills/performance/SKILL.md
+.agents/skills/seo/SKILL.md
+.agents/skills/web-quality-audit/SKILL.md
+.agents/skills/web-quality-audit/scripts/analyze.sh
