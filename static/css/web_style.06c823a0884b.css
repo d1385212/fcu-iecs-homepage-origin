@@ -629,6 +629,11 @@ footer ul.social-icons {
     color: black;
 }
 
+.section-index-index #carousel .carousel-item img {
+    width: 100%;
+    height: auto;
+}
+
 .section-index-index .honor-card {
     height: 100%;
     border: 0;
